@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthAPI", "AuthAPI.csproj", "{AD571616-63CA-4AE3-ABDE-596520F85247}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AUTHUI", "..\AUTHUI\AUTHUI.csproj", "{BCF16D74-EB7F-49C3-AF76-92AC9E54E4CE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AD571616-63CA-4AE3-ABDE-596520F85247}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD571616-63CA-4AE3-ABDE-596520F85247}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD571616-63CA-4AE3-ABDE-596520F85247}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD571616-63CA-4AE3-ABDE-596520F85247}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BCF16D74-EB7F-49C3-AF76-92AC9E54E4CE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BCF16D74-EB7F-49C3-AF76-92AC9E54E4CE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BCF16D74-EB7F-49C3-AF76-92AC9E54E4CE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BCF16D74-EB7F-49C3-AF76-92AC9E54E4CE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
